@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me</title>
+</head>
+<body>
+    <h1>Kristijan Veljanovski</h1>
+    <p>Digital Business Analytics</p>
+    <p>University of Information Science and Technology
+       "St. Paul the Apostle" - Ohrid</p>
+
+    <h2>Cloud Computing Service Models</h2>
+    <p>SaaS: Google Drive</p>
+    <p>PaaS: Vercel</p>
+    <p>IaaS: Amazon EC2</p>
+
+    <p id="today"></p>
+
+    <a href="/">Back to homepage</a>
+
+    <script>
+        document.getElementById("today").textContent =
+            "Updated: " + new Date().toLocaleDateString();
+    </script>
+</body>
+</html>
